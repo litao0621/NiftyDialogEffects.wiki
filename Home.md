@@ -1,0 +1,2 @@
+Welcome to the NiftyDialogEffects wiki!Suppressed: java.lang.ClassNotFoundException: com.nineoldandroids.animation.AnimatorSet
+    at java.lang.Class.classForName(Native Method) at java.lang.BootClassLoader.findClass(ClassLoader.java:781)at java.lang.BootClassLoader.loadClass(ClassLoader.java:841)
